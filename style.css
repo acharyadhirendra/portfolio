@@ -9,8 +9,8 @@
   --line: #d5ded8;
   --error: #b3261e;
 
-  --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
-  --font-body: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
+--font-display: "Manrope", "Segoe UI", system-ui, sans-serif;
+--font-body: "Inter", "Segoe UI", system-ui, sans-serif;
 
   --wrap: 1080px;
 }

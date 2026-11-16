@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
@@ -7,3 +8,14 @@
     <loc>https://portfolio-xi-ashy-42.vercel.app/projects.html</loc>
   </url>
 </urlset>
+=======
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://portfolio-xi-ashy-42.vercel.app/</loc>
+  </url>
+  <url>
+    <loc>https://portfolio-xi-ashy-42.vercel.app/projects.html</loc>
+  </url>
+</urlset>
+>>>>>>> afafd948136a224f695303d09d009c5565a9a9ab
