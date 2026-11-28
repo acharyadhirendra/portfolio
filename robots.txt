@@ -2,10 +2,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://portfolio-xi-ashy-42.vercel.app/sitemap.xml
-=======
-User-agent: *
-Allow: /
+Sitemap: https://dhirendracharya.vercel.app//sitemap.xml
 
-Sitemap: https://portfolio-xi-ashy-42.vercel.app/sitemap.xml
->>>>>>> afafd948136a224f695303d09d009c5565a9a9ab
